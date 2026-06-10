@@ -1,1 +1,2 @@
 id,date,category,impact,title,summary,why,source,url,verification_status,publish_status,weekly_candidate,monthly_observation,notes
+sim-20260610-002,2026-06-10,行业技术,高影响,模拟：主流 AI 平台更新多模态模型能力说明,这是模拟采集数据，用于展示技术更新如何被整理为能力变化、应用场景和潜在影响。真实版本需核对官方发布页和技术文档。,如果能力变化影响交互方式或内容生产流程，建议作为周会重点议题。,技术来源示例,https://openai.com/news/,Demo data - needs verification,rejected,yes,yes,人工审核不保留

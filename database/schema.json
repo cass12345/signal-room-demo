@@ -16,6 +16,10 @@
     "monthly_observation",
     "notes"
   ],
+  "derived_files": {
+    "approved_archive": "database/approved/approved_items.csv",
+    "click_metrics": "database/click_metrics.csv"
+  },
   "status_rules": {
     "publish_status": ["review", "published", "rejected"],
     "verification_status": ["Demo data", "Official claim", "Third-party source", "User feedback", "Needs verification"]

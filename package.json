@@ -9,6 +9,7 @@
     "preview": "vite preview --host 0.0.0.0",
     "sync:data": "node scripts/sync-from-database.mjs",
     "review:html": "node scripts/create-review-brief.mjs",
+    "archive:approved": "node scripts/archive-approved.mjs",
     "daily": "node scripts/sync-from-database.mjs && node scripts/create-review-brief.mjs"
   },
   "devDependencies": {

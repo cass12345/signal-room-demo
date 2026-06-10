@@ -1,4 +1,4 @@
-import { categories, signals } from "./data.js";
+import { categories, hotspots, signals } from "./data.js";
 
 const state = {
   date: "2026-06-10",
@@ -20,7 +20,7 @@ function signalCard(item, index) {
       </div>
       <div class="signal-footer">
         <span>${item.source}</span>
-        <a href="${item.url}" target="_blank" rel="noreferrer">查看来源</a>
+        <a href="${item.url}" target="_blank" rel="noreferrer" data-source-link data-signal-id="${item.id}" data-signal-title="${item.title}" data-signal-category="${item.category}">查看来源</a>
       </div>
     </article>
   `;
@@ -42,6 +42,7 @@ function renderDaily() {
         <p>真实系统中，这里会根据日期、分类和发布状态自动刷新。</p>
       </article>
     `;
+  bindTrackingPreview();
 }
 
 function renderWeekly() {
@@ -57,6 +58,45 @@ function renderWeekly() {
       `
     )
     .join("");
+}
+
+function renderHotspots() {
+  const list = document.querySelector("[data-hotspot-list]");
+  const total = hotspots.reduce((sum, item) => sum + item.clickCount, 0);
+  document.querySelector("[data-hotspot-total]").textContent = total;
+
+  list.innerHTML = hotspots.length
+    ? hotspots
+        .map(
+          (item, index) => `
+            <li>
+              <span>${String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <strong>${item.title}</strong>
+                <small>${item.category} / ${item.source}</small>
+              </div>
+              <b>${item.clickCount}</b>
+            </li>
+          `
+        )
+        .join("")
+    : `<li><div><strong>暂无点击数据</strong><small>接入统计工具后会自动更新。</small></div><b>0</b></li>`;
+}
+
+function bindTrackingPreview() {
+  document.querySelectorAll("[data-source-link]").forEach((link) => {
+    link.addEventListener("click", () => {
+      window.dispatchEvent(
+        new CustomEvent("signal-source-click", {
+          detail: {
+            id: link.dataset.signalId,
+            title: link.dataset.signalTitle,
+            category: link.dataset.signalCategory
+          }
+        })
+      );
+    });
+  });
 }
 
 function bindControls() {
@@ -86,6 +126,7 @@ function renderApp() {
       <nav aria-label="页面导航">
         <a href="#daily">日报</a>
         <a href="#weekly">周报</a>
+        <a href="#attention">关注热度</a>
         <a href="#monthly">月报观察池</a>
         <a href="#sources">信息源</a>
       </nav>
@@ -180,6 +221,21 @@ function renderApp() {
         <div class="signal-grid" data-daily-grid></div>
       </section>
 
+      <section id="attention" class="attention-section">
+        <article class="attention-copy">
+          <span>Click intelligence</span>
+          <h2>大家最关注哪条信息</h2>
+          <p>这里先用演示点击数据展示形态。真实版本中，点击来源链接时会记录信息 ID、标题、分类和时间。</p>
+        </article>
+        <article class="attention-panel">
+          <div>
+            <span>今日来源点击</span>
+            <b data-hotspot-total>0</b>
+          </div>
+          <ol data-hotspot-list></ol>
+        </article>
+      </section>
+
       <section id="weekly" class="story-grid">
         <article class="story story-accent">
           <h2>周报不是日报合集</h2>
@@ -234,6 +290,7 @@ function renderApp() {
   bindControls();
   renderDaily();
   renderWeekly();
+  renderHotspots();
 }
 
 renderApp();
