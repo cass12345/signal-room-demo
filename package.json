@@ -1,0 +1,17 @@
+{
+  "name": "signal-room-editorial-brief",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "sync:data": "node scripts/sync-from-database.mjs",
+    "review:html": "node scripts/create-review-brief.mjs",
+    "daily": "node scripts/sync-from-database.mjs && node scripts/create-review-brief.mjs"
+  },
+  "devDependencies": {
+    "vite": "^7.2.7"
+  }
+}

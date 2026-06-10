@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Official policy sites",
+    "type": "official",
+    "examples": ["https://www.gov.cn/zhengce/"],
+    "note": "Treat as official source. Still summarize conservatively."
+  },
+  {
+    "name": "Company newsroom and product docs",
+    "type": "official-company-claim",
+    "examples": ["https://www.apple.com/newsroom/", "https://openai.com/news/"],
+    "note": "Official company claims are not neutral third-party validation."
+  },
+  {
+    "name": "Regulatory and financial disclosure",
+    "type": "filing",
+    "examples": ["https://www.sec.gov/edgar/search/"],
+    "note": "Useful for company updates, financial disclosures, and official filings."
+  },
+  {
+    "name": "User feedback channels",
+    "type": "user-feedback",
+    "examples": ["https://www.reddit.com/"],
+    "note": "Use as user voice only, not verified market fact."
+  }
+]

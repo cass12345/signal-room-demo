@@ -1,0 +1,7 @@
+id,date,category,impact,title,summary,why,source,url,verification_status,publish_status,weekly_candidate,monthly_observation,notes
+demo-001,2026-06-10,政策,高影响,示例：政策网站发布新的行业监管文件,用于展示政策类信息进入日报后的呈现方式。真实系统会保留原文链接、发布时间和验证状态。,可能影响业务合规或产品边界，建议进入周会讨论。,政策来源示例,https://www.gov.cn/zhengce/,Demo data,published,yes,yes,示例数据
+demo-002,2026-06-10,竞品动态,高影响,示例：重点竞品更新产品功能与页面结构,用于展示竞品动作如何被摘要、标签化，并进入日报或周报候选池。,可能影响产品路线、功能优先级或商业化判断。,公司新闻示例,https://www.apple.com/newsroom/,Demo data,published,yes,yes,示例数据
+demo-003,2026-06-10,行业技术,中影响,示例：行业技术博客讨论 AI 工作流能力,用于展示技术趋势信号如何从单条新闻沉淀为月报观察主题。,可作为技术演进方向观察项，仍需后续验证落地情况。,技术来源示例,https://openai.com/news/,Demo data,published,yes,yes,示例数据
+demo-004,2026-06-10,经济,中影响,示例：宏观经济数据源更新关键指标,用于展示宏观环境信息如何被组织进同一套情报看板。,可辅助判断外部环境变化，但真实版本必须引用具体数据来源。,经济数据示例,https://www.bea.gov/,Demo data,published,no,no,示例数据
+demo-005,2026-06-09,社会,低影响,示例：社交平台出现目标用户相关讨论,用于展示用户声音或社会趋势弱信号如何被标记，而不被当作市场事实。,可作为用户反馈线索，不能直接作为结论。,用户反馈示例,https://www.reddit.com/,Demo data,published,no,no,示例数据
+demo-006,2026-06-08,竞品动态,中影响,示例：企业披露季度业务更新,用于展示公司公告类信息如何在日报、周报和月报之间流转。,如与重点公司相关，可纳入月报观察池。,披露来源示例,https://www.sec.gov/edgar/search/,Demo data,published,no,yes,示例数据

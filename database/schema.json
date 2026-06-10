@@ -1,0 +1,23 @@
+{
+  "description": "File-based demo database for Signal Room. All rows are demo or source-traceable items.",
+  "fields": [
+    "id",
+    "date",
+    "category",
+    "impact",
+    "title",
+    "summary",
+    "why",
+    "source",
+    "url",
+    "verification_status",
+    "publish_status",
+    "weekly_candidate",
+    "monthly_observation",
+    "notes"
+  ],
+  "status_rules": {
+    "publish_status": ["review", "published", "rejected"],
+    "verification_status": ["Demo data", "Official claim", "Third-party source", "User feedback", "Needs verification"]
+  }
+}
