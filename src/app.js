@@ -1,7 +1,7 @@
 import { categories, hotspots, signals } from "./data.js";
 
 const state = {
-  date: "2026-06-10",
+  date: "2026-06-11",
   category: "全部"
 };
 
@@ -137,8 +137,8 @@ function renderApp() {
       <section class="hero">
         <div class="hero-content">
           <div class="hero-meta">
-            <span>2026.06.10</span>
-            <span>Demo data only</span>
+            <span>2026.06.11</span>
+            <span>Verified sources</span>
           </div>
           <h1>Daily<br />Intelligence</h1>
           <p>自动收集外部信号，发布已确认情报，支撑周会和月报判断。</p>
@@ -204,9 +204,9 @@ function renderApp() {
         </div>
         <div class="controls">
           <select data-date-select aria-label="选择日期">
+            <option value="2026-06-11">2026.06.11</option>
             <option value="2026-06-10">2026.06.10</option>
             <option value="2026-06-09">2026.06.09</option>
-            <option value="2026-06-08">2026.06.08</option>
           </select>
           ${categories
             .map(

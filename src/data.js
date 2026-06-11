@@ -154,6 +154,90 @@ export const signals = [
     "source": "媒体来源示例",
     "url": "https://www.reuters.com/technology/",
     "clickCount": 0
+  },
+  {
+    "id": "real-20260611-001",
+    "title": "The Verge 实测称 Siri AI 的交互风格更克制直接",
+    "category": "社会",
+    "impact": "中影响",
+    "date": "2026-06-11",
+    "summary": "The Verge 于 2026-06-10 18:52 UTC-04 发布实测，认为新版 Siri AI 相比 Gemini 和 ChatGPT 更少寒暄、更偏工具属性；文章强调这是 hands-on 体验，不是 Apple 官方结论。",
+    "why": "这说明手机 AI 助手的竞争不只在模型能力，也在交互人格和用户关系边界；对手机 OS 体验设计有参考价值。",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/948155/apple-siri-ai-chatbot-personality",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-002",
+    "title": "The Verge hands-on：Siri AI 已能调用邮件日历和屏幕上下文完成任务",
+    "category": "行业技术",
+    "impact": "高影响",
+    "date": "2026-06-11",
+    "summary": "The Verge 在 WWDC 后 hands-on 中写到，新 Siri 可引用邮件、日历和屏幕信息，完成添加日程、设置提醒、回答出行时间等任务；文章同时指出该能力仍处于开发者 beta。",
+    "why": "这是 iOS 从应用入口转向系统级 AI agent 的重要信号，直接影响手机 OS 的交互入口、隐私架构和生态粘性。",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/947432/siri-ai-apple-intelligence-ios-27-wwdc",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-003",
+    "title": "Economic Times：手机竞争基准正在从硬件规格转向智能能力",
+    "category": "行业技术",
+    "impact": "中影响",
+    "date": "2026-06-11",
+    "summary": "Economic Times 于 2026-06-10 发布分析，认为 Google I/O 和 Apple WWDC 的共同信号是手机价值从硬件参数转向 AI、上下文理解和自动化能力。",
+    "why": "这是对手机 OS 与手机 AI 趋势的媒体分析，可作为周会讨论背景，但不应作为单独事实结论使用。",
+    "source": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/magazines/panache/specs-stopped-selling-smartphones-intelligence-is-the-new-benchmark-a-breakdown-of-google-i/o-and-apples-wwdc-2026/articleshow/131631479.cms",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-004",
+    "title": "AP：Apple 与欧盟就 Siri AI 在欧洲延迟上线互相归因",
+    "category": "政策",
+    "impact": "高影响",
+    "date": "2026-06-11",
+    "summary": "AP 于 2026-06-10 报道，Apple 将 Siri AI 在欧盟的延迟归因于 DMA 互操作要求；欧盟方面回应称法规并未禁止产品发布，并称 Apple 是自行选择暂缓。",
+    "why": "这直接影响 AI 助手在手机 OS 层的开放边界、隐私论证和区域发布节奏，是手机 AI 平台化的重要政策信号。",
+    "source": "AP News",
+    "url": "https://apnews.com/article/siri-ai-europe-apple-5d18df90b03e4e98ac528c8802e2b531",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-005",
+    "title": "MarketWatch：分析师称 Apple AI 功能可能成为新的订阅变现杠杆",
+    "category": "经济",
+    "impact": "中影响",
+    "date": "2026-06-11",
+    "summary": "MarketWatch 于 2026-06-08 引述 Evercore ISI 分析师观点称，Apple 部分 AI 图像生成和编辑能力可能通过使用额度与订阅扩展形成新的服务收入机会。",
+    "why": "这说明手机 OS 内置 AI 不只是功能升级，也可能改变服务收入结构和付费入口设计。",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/livecoverage/apple-wwdc-keynote-live-siri-ai-watch-ios/card/apple-has-a-new-monetization-lever-according-to-evercore-hXmPvciTenqy7jkH4LBl",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-006",
+    "title": "The Verge：Apple 暂未把 Siri AI 做成健康教练引发正向评价",
+    "category": "社会",
+    "impact": "中影响",
+    "date": "2026-06-11",
+    "summary": "The Verge 于 2026-06-11 讨论 Apple 在 AI 健康教练上的克制，与 Google、Oura、Fitbit 等更激进的 AI 健康路线形成对照。",
+    "why": "这反映用户和媒体对手机 AI 进入健康、情感陪伴等敏感场景的接受边界，适合进入周会讨论。",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/column/947005/optimizer-siri-ai-wwdc-2026-health-coaches",
+    "clickCount": 0
+  },
+  {
+    "id": "real-20260611-007",
+    "title": "Android Central：Gemini 已成为 Google 移动生态多端 AI 核心",
+    "category": "竞品动态",
+    "impact": "中影响",
+    "date": "2026-06-11",
+    "summary": "Android Central 于 2026-06-10 梳理 Gemini 的产品矩阵，提到 Gemini 正在 Pixel 手机、智能手表、Android Auto 和 Google Home 等入口中补充或替代 Google Assistant。",
+    "why": "这提供了 Apple Siri AI 的直接竞品参照：Google 正把 Gemini 作为跨设备 AI 层，而不是单一手机功能。",
+    "source": "Android Central",
+    "url": "https://www.androidcentral.com/apps-software/google-gemini",
+    "clickCount": 0
   }
 ];
 
